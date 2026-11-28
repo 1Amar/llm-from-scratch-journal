@@ -1,0 +1,18 @@
+# torch installed separately:
+#   uv pip install --python .venv/Scripts/python.exe torch==2.5.0 --index-url https://download.pytorch.org/whl/cu118
+tiktoken
+numpy
+matplotlib
+pandas
+tqdm
+jupyterlab
+ipykernel
+ipywidgets
+transformers>=4.45,<5   # 5.x needs torch>=2.6; GTX 1080 stays on 2.5
+sentence-transformers<5
+datasets
+accelerate
+peft<0.18
+safetensors
+scikit-learn
+huggingface_hub
